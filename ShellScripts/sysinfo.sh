@@ -23,10 +23,8 @@ CPU_MODEL=$(lscpu | awk -F: '/Model name:/ {
 }')
 
 CPU_CORES=$(lscpu | awk -F: '
-/Core(s) per socket:/ {cores=$2; gsub(/ /,"",cores)}
-/Socket(s):/ {sockets=$2; gsub(/ /,"",sockets)}
-END {print cores*sockets}
-')
+/^CPU\(s\):/ {print $2; exit}
+' | xargs)
 
 echo "CPU Model: $CPU_MODEL"
 echo "Number of Cores: $CPU_CORES"
