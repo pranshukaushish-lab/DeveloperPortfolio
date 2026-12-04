@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Pranshu Kaushish
+Roll Number: 2601010328
+Date: Fri Dec  4 07:53:53 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 13th Gen Intel(R) Core(TM) i5-13450HX
+Number of Cores: 0
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 563Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+     86 systemd-udevd    0.0
+      1 systemd          0.0
+    826 bash             0.0
+
+==========================================
+Report generated successfully.
+==========================================
