@@ -29,7 +29,7 @@ Academic laboratory work involving programming, Git and GitHub workflows, Linux,
 
 **Technologies:** Python, Linux, Bash, Git, GitHub, Markdown
 
-🔗 [View CSE103 Lab Repository](https://github.com/shivamnegi-cloud/cse103-lab-LAB3)
+🔗 [View CSE103 Lab Repository](https://github.com/pranshukaushish-lab/cse103-lab-LAB3)
 
 ### 2. Developer Portfolio
 
@@ -37,9 +37,9 @@ My personal developer portfolio repository containing my learning roadmap, progr
 
 **Technologies:** HTML, CSS, Markdown, GitHub Pages
 
-🔗 [View Developer Portfolio Repository](https://github.com/shivamnegi-cloud/DeveloperPortfolio)
+🔗 [View Developer Portfolio Repository]((https://github.com/pranshukaushish-lab/DeveloperPortfolio/))
 
-🌐 [Visit My Live Portfolio Website](https://shivamnegi-cloud.github.io/DeveloperPortfolio/)
+🌐 [Visit My Live Portfolio Website](hhttps://pranshukaushish-lab.github.io/DeveloperPortfolio/?utm_source=chatgpt.com)
 
 ### 3. AI Study Agent
 
