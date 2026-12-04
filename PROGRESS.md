@@ -13,7 +13,7 @@ This file tracks my progress on coding and web development platforms as part of 
 - [x] Upload certificate image to this repository
 - [x] Record public profile URL
 
-Certificate: `HackerRank Python(basics).png`
+Certificate: `[HackerRank Python(basics)`](https://www.hackerrank.com/certificates/68ab2bfb9497)
 
 ## 2. LeetCode
 
@@ -22,7 +22,7 @@ Certificate: `HackerRank Python(basics).png`
 - [x] Solve Palindrome Number (#9) using Python 3
 - [x] Record public profile URL
 
-Profile: https://leetcode.com/u/shivam_negi_06/
+Profile: (https://leetcode.com/u/GT1rFtmkH9/)
 
 ## 3. freeCodeCamp
 
@@ -31,7 +31,7 @@ Profile: https://leetcode.com/u/shivam_negi_06/
 - [x] Complete Cafe Menu (Steps 1–10)
 - [x] Record public profile URL
 
-Profile: https://www.freecodecamp.org/fcc-8feba537-8d7b-4b61-870f-df9484ab9c8e
+Profile: https://www.freecodecamp.org/fcc-5bc9947c-fe1a-49aa-a2eb-23d914cb73b3
 
 ## 4. Other Learning Platforms
 
