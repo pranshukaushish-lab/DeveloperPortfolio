@@ -84,11 +84,11 @@ I am interested in developing my skills in frontend development, backend program
 
 | Platform | Profile |
 |---|---|
-| GitHub | [Pranshu](https://github.com/shivamnegi-cloud) |
-| LinkedIn | [Pranshu](https://www.linkedin.com/in/shivam-negi-0bb792430/) |
-| LeetCode | [Pranshu](https://leetcode.com/u/shivam_negi_06/) |
-| HackerRank | [Pranshu](https://www.hackerrank.com/profile/negishivam2006) |
-| freeCodeCamp | [My Profile](https://www.freecodecamp.org/fcc-8feba537-8d7b-4b61-870f-df9484ab9c8e) |
+| GitHub | [Pranshu](https://github.com/pranshukaushish-lab) |
+| LinkedIn | [Pranshu](https://www.linkedin.com/in/pranshu-kaushish-b6a516434/) |
+| LeetCode | [Pranshu](https://leetcode.com/u/GT1rFtmkH9/) |
+| HackerRank | [Pranshu](https://www.hackerrank.com/certificates/68ab2bfb9497?test_finished=true) |
+| freeCodeCamp | [My Profile](https://www.freecodecamp.org/fcc-5bc9947c-fe1a-49aa-a2eb-23d914cb73b3) |
 
 ---
 
